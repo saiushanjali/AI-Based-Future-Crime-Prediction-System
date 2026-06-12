@@ -1,0 +1,18 @@
+{
+    "accuracy": 0.33575,
+    "num_classes": 12,
+    "classes": [
+        "ASSAULT",
+        "BATTERY",
+        "BURGLARY",
+        "CRIMINAL DAMAGE",
+        "DECEPTIVE PRACTICE",
+        "HOMICIDE",
+        "KIDNAPPING",
+        "MOTOR VEHICLE THEFT",
+        "NARCOTICS",
+        "ROBBERY",
+        "THEFT",
+        "WEAPONS VIOLATION"
+    ]
+}
