@@ -108,13 +108,13 @@ AI_Based_Future_Crime_Prediction_System/
 
 ## 🚀 Execution & Setup Instructions
 
-### Step 1: Open Project in VS Code
-Open the project directory in VS Code or your preferred editor:
+### Step 1: Open Project Folder
+Open the project directory in your terminal:
 ```bash
-cd C:\Users\anjal\.gemini\antigravity\scratch\AI_Based_Future_Crime_Prediction_System
+cd AI-Based-Future-Crime-Prediction-System
 ```
 
-### Step 2: Set Up Virtual Environment (Optional but Recommended)
+### Step 2: Set Up Virtual Environment (Optional)
 Create and activate a virtual environment:
 ```bash
 # Create virtual environment
@@ -125,43 +125,15 @@ python -m venv venv
 ```
 
 ### Step 3: Install Required Dependencies
-Install the packages:
+Install the required packages:
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 4: Run the Backend Modules in Order
-Run each module sequentially to generate the dataset, preprocess it, extract hotspots, and train the predictive classifier.
-
-1. **Merge/Generate Datasets**:
-   ```bash
-   python src/merge_datasets.py
-   ```
-   *Note: If raw Chicago crime datasets are missing, this script will automatically generate highly realistic synthetic datasets to make the system run out-of-the-box.*
-
-2. **Run Data Preprocessing**:
-   ```bash
-   python src/preprocessing.py
-   ```
-
-3. **Train Hotspot Clustering**:
-   ```bash
-   python src/hotspot_detection.py
-   ```
-
-4. **Train XGBoost Classifier**:
-   ```bash
-   python src/train_model.py
-   ```
-
-5. **Generate XAI Global SHAP Plots**:
-   ```bash
-   python src/shap_analysis.py
-   ```
-
-### Step 5: Launch the Streamlit App Dashboard
+### Step 4: Launch the Streamlit App Dashboard
 Run the Streamlit application:
 ```bash
 streamlit run dashboard/app.py
 ```
-A browser tab will automatically open at `http://localhost:8501/` displaying the dynamic dashboard!
+*Note: Since the trained models and preprocessed datasets are already included in this repository, the application will run out-of-the-box. If you ever need to re-train the models from scratch on new data, you can run the files in the `src/` folder (`merge_datasets.py`, `preprocessing.py`, `hotspot_detection.py`, and `train_model.py`) in that sequence.*
+
